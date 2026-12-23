@@ -104,7 +104,7 @@ time_start = time()
 INPUT_FILE = "./data/q15_p2.txt"
 data = [line.rstrip('\n') for line in open(INPUT_FILE, "r")]
 
-ans2 = solve3(Grid(data), 2026)
+ans2 = solve2(Grid(data), 2026)
 print(f"part 2: {ans2}  ({time() - time_start:.3f}s)")
 
 # ********************************* part 3
